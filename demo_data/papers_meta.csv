@@ -1,0 +1,5 @@
+id,title,published,primary_category,citation_count,source
+synthetic-1,Example A,2019-01-01T00:00:00Z,cs.CV,10,core
+synthetic-2,Example B,2020-02-01T00:00:00Z,cs.CV,4,core
+synthetic-3,Example C,2020-03-01T00:00:00Z,cs.LG,2,core
+synthetic-4,Example D,2018-01-01T00:00:00Z,cs.CV,20,snowball
