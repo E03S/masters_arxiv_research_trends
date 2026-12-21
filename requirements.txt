@@ -1,0 +1,12 @@
+fastapi==0.128.2
+pydantic==2.13.5
+uvicorn>=0.30,<1
+SQLAlchemy==2.0.50
+alembic==1.18.4
+psycopg[binary]>=3.2,<4
+PyJWT==2.13.0
+pandas==2.2.3
+numpy>=1.26,<3
+arxiv>=2.1,<3
+requests>=2.32,<3
+tqdm>=4.66,<5

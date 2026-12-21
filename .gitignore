@@ -1,0 +1,27 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.db
+*.sqlite*
+*.pem
+*.key
+secrets/
+data/*
+!data/.gitkeep
+
+# Windows metadata
+*:Zone.Identifier
+
+# Local environment
+.aws/
+.codex/
+.agents/
+
+# Duplicate project files inside tests
+/tests/*
+!/tests/*.py
